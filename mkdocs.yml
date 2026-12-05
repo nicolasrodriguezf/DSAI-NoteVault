@@ -1,0 +1,81 @@
+site_name: DSAI NoteVault
+site_description: Free, student-made study notes for the Data Science & AI bachelor at Leiden University.
+site_url: https://nicolasrodriguezf.github.io/DSAI-NoteVault/
+repo_url: https://github.com/nicolasrodriguezf/DSAI-NoteVault
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle: {icon: material/weather-sunny, name: Light mode}
+  features:
+    - navigation.instant
+    - navigation.path
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+    - content.tabs.link
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.details
+  - pymdownx.highlight: {anchor_linenums: true}
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Year 1:
+      - year-1/index.md
+      - Semester 1:
+          - Introduction to Programming:
+              - itp/index.md
+              - Exam notes: itp/exam-notes.md
+              - Start language cheat sheet: itp/start-language.md
+              - "Week 1: Getting started": itp/week-01.md
+              - "Week 2: Variables & memory": itp/week-02.md
+              - "Week 3: Conditionals & loops": itp/week-03.md
+              - "Week 4: Functions": itp/week-04.md
+              - "Week 5: Scope & classes": itp/week-05.md
+              - "Week 6: Methods": itp/week-06.md
+              - "Week 7: Errors & debugging": itp/week-07.md
+              - "Week 8: Data structures & NumPy": itp/week-08.md
+              - "Week 9: Recursion": itp/week-09.md
+              - "Week 10: Advanced functions": itp/week-10.md
+              - "Week 11: Class attributes & generators": itp/week-11.md
+              - "Week 12: Files & plotting": itp/week-12.md
+              - "Week 13: Inheritance": itp/week-13.md
+              - "Week 14: f-strings & advanced control flow": itp/week-14.md
+          - Orientation AI:
+              - oai/index.md
+              - Exam notes: oai/exam-notes.md
+              - "Class 1: Can machines think?": oai/class-01.md
+              - "Class 2: What is real?": oai/class-02.md
+              - "Class 3: Embodied & evolved minds": oai/class-03.md
+              - "Class 4: AI ethics": oai/class-04.md
+              - "Class 5: Intentionality & creativity": oai/class-05.md
+              - "Class 6: State of the art & the singularity": oai/class-06.md
+              - Studying with AI tools: oai/study-with-ai.md
+      - Semester 2: year-1/semester-2.md
+  - Year 2: year-2/index.md
+  - Year 3: year-3/index.md
